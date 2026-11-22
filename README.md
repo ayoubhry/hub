@@ -22,6 +22,10 @@ Portail centralisé regroupant mes projets web, applications et études de cas.
 
 > Lien : https://ayoubhry.github.io/Xbox-Breakdown/
 
+**Jarvis Agency** : Studio multi-agents IA 100 % local et privé.
+
+> Lien : https://ayoubhry.github.io/jarvis-agency/
+
 ## 📁 Structure
 
 ```text

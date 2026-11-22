@@ -31,12 +31,17 @@ window.SITE = {
     { repo: 'Xbox-Breakdown', name: 'Xbox Breakdown', img: 'assets/img/xbox-breakdown.jpg', fit: 'cover', bg: ['#000', '#000'], state: 'En développement',
       live: 'https://ayoubhry.github.io/Xbox-Breakdown/', open: 'live',
       desc: "Application Windows d'aide au diagnostic des consoles Xbox : à partir des symptômes, elle guide les tests et fait évoluer les causes possibles.",
-      tags: ['C#', '.NET', 'SQLite'] }
+      tags: ['C#', '.NET', 'SQLite'] },
+    { repo: 'jarvis-agency', name: 'Jarvis Agency', img: 'assets/img/jarvis-agency.png', fit: 'icon', bg: ['#04130f', '#0e5f4a'],
+      live: 'https://ayoubhry.github.io/jarvis-agency/', open: 'live',
+      desc: "Studio de 11 agents IA spécialisés qui tourne 100 % en local avec Ollama : routage automatique de la demande, mémoire SQLite, client Windows et application Android.",
+      tags: ['Python', 'FastAPI', 'Ollama', 'SQLite'] }
   ],
   /* Compétences : une ligne = un bloc. Colle ici celles de ton profil LinkedIn (Profil > Compétences). */
   skills: [
     { t: 'Développement web', n: 'Portfolio, Docs et interface de Mcdo Tracker', items: ['HTML 5', 'CSS 3', 'JavaScript', 'GitHub Pages'] },
     { t: 'Python', n: 'Serveur, scraping et carte dans Mcdo Tracker', items: ['Flask', 'Playwright', 'API REST', 'Leaflet'] },
+    { t: 'IA locale', n: 'Jarvis Agency, studio multi-agents', items: ['Ollama', 'FastAPI', 'SQLite', 'Python'] },
     { t: 'Applications Windows', n: 'Xbox Breakdown, en développement', items: ['C#', '.NET', 'SQLite'] },
     { t: 'BTS SIO option SISR', n: "Les 3 blocs de compétences du diplôme", items: ['Support et services informatiques', 'Administration systèmes et réseaux', 'Cybersécurité'] }
   ]
