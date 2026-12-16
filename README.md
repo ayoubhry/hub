@@ -18,13 +18,9 @@ Portail centralisé regroupant mes projets web, applications et études de cas.
 
 > Lien : https://github.com/ayoubhry/mcdo-tracker
 
-**Xbox Breakdown** : Étude visuelle et technique de composants.
+**AD Mairie** : Système d'information d'une mairie fictive (BTS SIO SISR).
 
-> Lien : https://ayoubhry.github.io/Xbox-Breakdown/
-
-**Jarvis Agency** : Studio multi-agents IA 100 % local et privé.
-
-> Lien : https://ayoubhry.github.io/jarvis-agency/
+> Lien : https://ayoubhry.github.io/ad-mairie/
 
 ## 📁 Structure
 
