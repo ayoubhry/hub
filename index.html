@@ -4,138 +4,122 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ayoub Houraoui — Projets</title>
-<meta name="description" content="Mes projets réunis dans un menu façon console : portfolio, docs, Mcdo Tracker et AD Mairie.">
-<meta name="theme-color" content="#ebebeb">
-<script>try{var P=JSON.parse(localStorage.getItem("prefs")||"{}"),h=document.documentElement,t=P.theme||"auto";h.dataset.theme=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;h.dataset.accent=P.accent||"cyan";h.dataset.anim=P.anim===false?"off":"on";h.dataset.stage=(location.search.indexOf("skip")>-1||location.hash.length>1||P.intro===false||sessionStorage.getItem("booted"))?"menu":"boot"}catch(e){}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/intro.css">
-<link rel="stylesheet" href="css/settings.css">
+<meta name="description" content="Mes projets réunis dans un bureau façon système d'exploitation : portfolio, docs, Mcdo Tracker et AD Mairie. Étudiant en BTS SIO option SISR à Caen.">
+<meta name="theme-color" content="#e8eefb">
+<script>try{var h=document.documentElement,P=JSON.parse(localStorage.getItem("hubos.prefs")||"{}"),t=P.theme||"auto";h.dataset.theme=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;h.dataset.accent=P.accent||"blue";h.dataset.wall=P.wall||"aurore";h.dataset.stage=(location.search.indexOf("skip")>-1||location.hash.length>1||P.intro===false||sessionStorage.getItem("booted"))?"desk":"boot"}catch(e){document.documentElement.dataset.stage="desk"}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%232f6df0%22/><g fill=%22white%22><circle cx=%2216%22 cy=%2216%22 r=%224.4%22/><circle cx=%2216%22 cy=%225.6%22 r=%222.9%22/><circle cx=%2225%22 cy=%2221%22 r=%222.9%22/><circle cx=%227%22 cy=%2221%22 r=%222.9%22/></g></svg>">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/windows.css">
+<link rel="stylesheet" href="css/boot.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
- <symbol id="i-user" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c.7-3 3-4.4 5.5-4.4s4.8 1.400 5.500 4.400"/></symbol>
- <symbol id="i-list" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
- <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
- <symbol id="i-code" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m9.500 9.500-2.500 2.500 2.500 2.500M14.500 9.500l2.500 2.500-2.500 2.500"/></symbol>
- <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
- <symbol id="i-pad" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5.500"/><path d="M7 10.500v4M5 12.500h4"/><circle cx="16" cy="11.500" r=".7"/><circle cx="18" cy="13.500" r=".7"/></symbol>
- <symbol id="i-screen" viewBox="0 0 24 24"><rect x="6" y="2.500" width="12" height="19" rx="2.500"/><path d="M10.500 18.500h3"/></symbol>
- <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
- <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2.400"/><path stroke-width="3.200" stroke-linecap="butt" d="M12 2.800v3M12 18.200v3M2.800 12h3M18.200 12h3M5.500 5.500l2.100 2.100M16.400 16.400l2.100 2.100M18.500 5.500l-2.100 2.100M7.600 16.400l-2.100 2.100"/></symbol>
- <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3v8M6.400 6.800a8 8 0 1 0 11.200 0"/></symbol>
- <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.500 12.800a10 10 0 0 1 13 0M9 16.400a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r=".8"/></symbol>
-</svg>
+<script src="js/icons.js"></script>
 
-<div id="bgfx"></div>
+<div id="wall" aria-hidden="true"></div>
 
-<div id="boot" role="status" aria-label="Chargement">
- <div class="bav">AH<img src="https://avatars.githubusercontent.com/u/189090772?s=240&v=4" alt="" onerror="this.remove()"></div>
- <div class="bname">Ayoub Houraoui</div>
- <div class="bsub">Portfolio</div>
- <div class="bdots"><i></i><i></i><i></i></div>
- <div class="bbar"><i></i></div>
+<div id="os">
+ <header id="topbar">
+  <div class="tb-l">
+   <button class="tb-logo" id="b-logo" aria-label="Menu HubOS"><svg class="ic"><use href="#g-hub"/></svg></button>
+   <button class="tb-act" id="b-act">Activités</button>
+   <span class="tb-app" id="b-app">Bureau</span>
+   <button class="tb-menu" id="m-win">Fenêtre</button>
+   <button class="tb-menu" id="m-help">Aide</button>
+  </div>
+  <button class="tb-clock-c" id="b-clock-c" aria-label="Calendrier"></button>
+  <div class="tb-r">
+   <span class="tb-ic" id="b-wifi" title="Connexion"><svg class="ic"><use href="#g-wifi"/></svg></span>
+   <span class="tb-bat" id="b-bat" hidden><span id="b-batv">100%</span><svg viewBox="0 0 28 14" aria-hidden="true"><rect x=".75" y=".75" width="23.5" height="12.5" rx="3.4" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6"/><rect id="b-bfill" x="2.4" y="2.4" width="20" height="9.2" rx="1.8" fill="currentColor"/><rect x="25" y="4.2" width="2.5" height="5.6" rx="1.1" fill="currentColor" opacity=".6"/></svg></span>
+   <button class="tb-qs" id="b-qs" aria-label="Réglages rapides"><svg class="ic"><use href="#g-sliders"/></svg></button>
+   <button class="tb-clock" id="b-clock" aria-label="Calendrier"></button>
+  </div>
+ </header>
+
+ <div id="icons" aria-label="Bureau"></div>
+ <div id="desk"></div>
+ <div id="snap" hidden></div>
+
+ <nav id="dock" aria-label="Applications">
+  <button class="di dstart" id="d-start" aria-label="Menu Démarrer" data-label="Démarrer"><svg class="ic"><use href="#g-hub"/></svg></button>
+  <button class="dsearch" id="d-search"><svg class="ic"><use href="#g-search"/></svg><span>Rechercher</span></button>
+  <button class="di dlaunch" id="d-launch" aria-label="Launchpad" data-label="Launchpad"><span class="ai ai-launch"><svg class="ic"><use href="#g-tiles"/></svg></span></button>
+  <div class="dapps" id="dapps"></div>
+  <button class="di dgrid" id="d-grid" aria-label="Afficher les applications" data-label="Afficher les applications"><svg class="ic"><use href="#g-dots"/></svg></button>
+  <div class="tray">
+   <button class="tray-sys" id="t-sys" aria-label="Réglages rapides"><svg class="ic"><use href="#g-wifi"/></svg><svg class="ic"><use href="#g-volume"/></svg><svg class="ic"><use href="#g-battery"/></svg></button>
+   <button class="tray-clock" id="t-clock" aria-label="Calendrier"><b id="t-time">--:--</b><span id="t-date"></span></button>
+  </div>
+ </nav>
 </div>
 
-<div id="gate" aria-label="Accueil">
- <aside class="gnews">
-  <div class="nlist" id="nlist"></div>
-  <button class="gy" id="gy"><i>Y</i>À la une</button>
- </aside>
- <div class="gmain">
-  <div class="gtop">
-   <span class="gpill"><svg class="ic"><use href="#i-user"/></svg>BTS SIO SISR<b><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 1.6v6.8M1.6 5h6.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></b></span>
-   <div class="status"><time id="gclock">--:--</time><svg class="ic" id="gwifi" aria-hidden="true"><use href="#i-wifi"/></svg><span class="bat" id="gbat" hidden><span id="gbatv">100%</span><svg viewBox="0 0 28 14" aria-hidden="true"><rect x=".75" y=".75" width="23.5" height="12.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect id="gbfill" x="2.5" y="2.5" width="20" height="9" rx="1.5" fill="currentColor"/><rect x="25" y="4" width="2.5" height="6" rx="1" fill="currentColor"/></svg></span></div>
-  </div>
-  <button class="ghome" id="ghome" aria-label="Commencer"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46.500" fill="none" stroke="currentColor" stroke-width="5.500"/><path d="M26 50 50 28l24 22" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 50h34v26H33z" fill="currentColor"/><rect x="44" y="59" width="12" height="11" fill="var(--bg)"/></svg></button>
-  <button class="gstart" id="gstart"><i>A</i>Commencer</button>
+<div id="launcher" hidden role="dialog" aria-label="Applications">
+ <div class="lbox">
+  <label class="lsearch"><svg class="ic"><use href="#g-search"/></svg><input id="lq" type="search" placeholder="Rechercher une application ou un projet" autocomplete="off" spellcheck="false"></label>
+  <div class="lsec"><h3>Épinglées</h3><div class="lgrid" id="lgrid"></div></div>
+  <div class="lsec lrec"><h3>Recommandés</h3><div class="lreclist" id="lrec"></div></div>
+  <footer class="lfoot">
+   <button class="luser-btn" id="l-user"><span class="lfav">AH</span><span id="l-name">Ayoub Houraoui</span></button>
+   <button class="lpow" id="l-pow" aria-label="Alimentation"><svg class="ic"><use href="#g-power"/></svg></button>
+  </footer>
  </div>
 </div>
 
-<div class="scr" id="scr">
- <div class="users">
-  <button class="av" id="u-me" style="background:#d94f4f" aria-label="À propos">AH<img src="https://avatars.githubusercontent.com/u/189090772?s=120&v=4" alt="" onerror="this.remove()"></button>
-  <a class="av" style="background:#0a66c2" href="https://fr.linkedin.com/in/ayoub-houraoui" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-  <a class="av" style="background:#24292f" href="https://github.com/ayoubhry" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic" style="width:60%;height:60%"><use href="#i-github"/></svg></a>
+<div class="pop" id="pop-cal" hidden role="dialog" aria-label="Calendrier"></div>
+<div class="pop" id="pop-qs" hidden role="dialog" aria-label="Réglages rapides"></div>
+<div id="menu" hidden role="menu"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<div id="lock" role="dialog" aria-label="Écran de verrouillage">
+ <div class="ltop"><div class="ldate" id="ldate"></div><div class="ltime" id="ltime">--:--</div></div>
+ <div class="lnotifs" id="lnotifs"></div>
+ <div class="luser">
+  <div class="lav">AH<img id="lav-img" alt=""></div>
+  <div class="lname">Ayoub Houraoui</div>
+  <div class="lsub">BTS SIO SISR · Caen</div>
+  <button class="lbtn" id="lgo">Ouvrir la session</button>
+  <div class="lhint">ou appuie sur Entrée</div>
  </div>
- <div class="status">
-  <time id="clock">--:--</time>
-  <svg class="ic" id="wifi" aria-label="Connexion"><use href="#i-wifi"/></svg>
-  <span class="bat" id="bat" hidden><span id="batv">100%</span><svg viewBox="0 0 28 14" aria-hidden="true"><rect x=".75" y=".75" width="23.500" height="12.500" rx="3" fill="none" stroke="currentColor" stroke-width="1.500"/><rect id="bfill" x="2.500" y="2.500" width="20" height="9" rx="1.500" fill="currentColor"/><rect x="25" y="4" width="2.500" height="6" rx="1" fill="currentColor"/></svg></span>
- </div>
-
- <section class="view" id="v-projets">
-  <div class="row" id="row" aria-label="Projets"></div>
-  <div class="cap" id="cap" aria-live="polite"></div>
- </section>
-
- <section class="view page" id="v-apropos" hidden>
-  <h1>À propos</h1>
-  <div class="panel about">
-   <div class="pic">AH<img src="https://avatars.githubusercontent.com/u/189090772?s=240&v=4" alt="" onerror="this.remove()"></div>
-   <div><h2>Ayoub Houraoui</h2><p class="mute">Étudiant en BTS SIO option SISR, à Caen</p>
-   <p>Cette page réunit mes projets : un portfolio, un dépôt de documentation, un outil qui cartographie les menus des McDonald's de Caen et le projet d'infrastructure d'une mairie réalisé en BTS SIO.</p></div>
-  </div>
- </section>
-
- <section class="view page" id="v-competences" hidden>
-  <h1>Compétences</h1>
-  <div class="panel" id="skills"></div>
- </section>
-
- <section class="view page" id="v-contact" hidden>
-  <h1>Contact</h1>
-  <div class="panel">
-   <a class="rl" href="mailto:ayoub.houraoui.contact@gmail.com">E-mail<span>ayoub.houraoui.contact@gmail.com</span></a>
-   <a class="rl" href="https://fr.linkedin.com/in/ayoub-houraoui" target="_blank" rel="noopener">LinkedIn<span>ayoub-houraoui</span></a>
-   <a class="rl" href="https://github.com/ayoubhry" target="_blank" rel="noopener">GitHub<span>ayoubhry</span></a>
-  </div>
- </section>
-
- <section class="view page" id="v-commandes" hidden>
-  <h1>Commandes</h1>
-  <div class="panel">
-   <div class="rl">Naviguer<span>← →</span></div>
-   <div class="rl">Barre du bas / projets<span>↓ ↑</span></div>
-   <div class="rl">OK (A)<span>Entrée</span></div>
-   <div class="rl">Retour (B)<span>Échap</span></div>
-   <div class="rl">Options (+)<span>O</span></div>
-  </div>
- </section>
-
-
- <nav class="dock" id="dock" aria-label="Navigation"></nav>
- <div id="dlabel"></div>
-
+ <div class="lsys"><svg class="ic" id="l-wifi"><use href="#g-wifi"/></svg></div>
 </div>
 
-<footer class="foot">
- <svg class="joy" viewBox="0 0 50 32" aria-hidden="true"><g fill="#4cd964"><rect x="1" y="3" width="3" height="4"/><rect x="1" y="10" width="3" height="4"/></g><g fill="#999"><rect x="1" y="17" width="3" height="4"/><rect x="1" y="24" width="3" height="4"/></g><rect x="10" y="2" width="16" height="28" rx="8" fill="currentColor"/><rect x="29" y="2" width="16" height="28" rx="8" fill="currentColor"/><circle cx="18" cy="10" r="3.200" fill="var(--bg)"/><circle cx="37" cy="22" r="3.200" fill="var(--bg)"/></svg>
- <div class="hints">
-  <button class="key" id="kb"><i>B</i>Retour</button>
-  <button class="key" id="ko"><i><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 1.6v6.8M1.6 5h6.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></i>Options</button>
-  <button class="key" id="ka"><i>A</i>OK</button>
+<div id="boot" role="status" aria-label="Démarrage">
+ <div class="bcore">
+  <div class="bmark"><svg class="ic"><use href="#g-hub"/></svg></div>
+  <div class="bname">HubOS</div>
+  <div class="bbar"><i></i></div>
  </div>
-</footer>
-
-<div id="settings" hidden role="dialog" aria-label="Paramètres" data-zone="nav">
- <header class="sh"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg><h1>Paramètres</h1></header>
- <div class="sbody"><nav class="snav" id="snav"></nav><section class="spane" id="spane"></section></div>
- <div class="sf"></div>
+ <pre class="blog" id="blog"></pre>
+ <div class="bhint">Appuie sur une touche pour passer</div>
 </div>
-<div id="launch" hidden></div>
-<div id="toast" role="status" aria-live="polite"></div>
-<aside id="opts" aria-label="Options"><h2>Options</h2><ul id="optl"></ul></aside>
-<div id="sleep"><div id="sclock">--:--</div><p>Touche l'écran ou appuie sur une touche pour réveiller</p></div>
+
+<div id="off">
+ <button id="offbtn"><svg class="ic"><use href="#g-power"/></svg><span>Allumer</span></button>
+</div>
+
+<noscript>
+ <div style="position:fixed;inset:0;z-index:99999;background:#0b0e1a;color:#eef1f7;font:16px/1.6 system-ui,sans-serif;padding:8vh 8vw">
+  <h1 style="font-size:1.6rem">Ayoub Houraoui — Projets</h1>
+  <p>Cette page demande JavaScript. En attendant, voici mes projets :</p>
+  <ul>
+   <li><a style="color:#8ab4ff" href="https://ayoubhry.github.io/portfolio/">Portfolio</a></li>
+   <li><a style="color:#8ab4ff" href="https://ayoubhry.github.io/docs/">Docs</a></li>
+   <li><a style="color:#8ab4ff" href="https://github.com/ayoubhry/mcdo-tracker">Mcdo Tracker</a></li>
+   <li><a style="color:#8ab4ff" href="https://ayoubhry.github.io/ad-mairie/">AD Mairie</a></li>
+   <li><a style="color:#8ab4ff" href="https://github.com/ayoubhry">GitHub</a></li>
+  </ul>
+ </div>
+</noscript>
 
 <script src="js/data.js"></script>
 <script src="js/prefs.js"></script>
 <script src="js/sfx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/wm.js"></script>
+<script src="js/apps.js"></script>
+<script src="js/terminal.js"></script>
+<script src="js/shell.js"></script>
 <script src="js/main.js"></script>
-<script src="js/settings.js"></script>
-<script src="js/intro.js"></script>
 </body>
 </html>

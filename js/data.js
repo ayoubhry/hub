@@ -1,21 +1,34 @@
-/* ---- À MODIFIER : le contenu du site se règle ici ----
-   img   : visuel de la tuile (dossier assets/img)
-   fit   : 'icon' = icône centrée sur le dégradé, 'cover' = visuel plein cadre
-   light : true si le dégradé est clair (texte foncé sur la page du projet)
-   open  : où mène « A » / le clic sur la tuile. Par défaut le dépôt GitHub ; 'live' = le site du projet (si `live` existe) */
+/* ---- À MODIFIER : tout le contenu du site se règle ici ----
+   Projets
+     img   : visuel de l'icône (dossier assets/img)
+     bg    : dégradé derrière l'icône
+     light : true si le dégradé est clair
+     live  : adresse du site en ligne (facultatif). Si elle existe, la fenêtre du projet propose un « Aperçu en direct ».
+     open  : où mène « Ouvrir » dans le terminal et les menus. Par défaut le dépôt GitHub ; 'live' = le site du projet.
+     state : petite mention affichée sous le nom (stage, formation…)
+   Style du bureau (defaultShell) : 'auto' (celui de l'ordinateur du visiteur), 'macos', 'windows' ou 'linux'. */
 window.SITE = {
   gh: 'ayoubhry',
+  name: 'Ayoub Houraoui',
+  role: 'Étudiant en BTS SIO option SISR',
+  city: 'Caen',
+  avatar: 'https://avatars.githubusercontent.com/u/189090772',
+  email: 'ayoub.houraoui.contact@gmail.com',
+  linkedin: 'https://fr.linkedin.com/in/ayoub-houraoui',
+  about: "Cette page réunit mes projets : un portfolio, un dépôt de documentation, un outil qui cartographie les menus des McDonald's de Caen et le projet d'infrastructure d'une mairie réalisé en BTS SIO.",
+
+  defaultShell: 'auto',
+
   /* Sons : dépose tes fichiers dans assets/audio/ (.m4a ou .mp3 ; si un fichier manque, un petit bip est joué à la place).
-     home = « A » sur l'accueil · settings = ouverture des paramètres · launch = choix d'un projet */
+     home = ouverture de session · launch = ouverture d'un projet */
   sounds: {
     home: ['assets/audio/home.m4a', 'assets/audio/home.mp3'],
-    settings: ['assets/audio/settings.m4a', 'assets/audio/settings.mp3'],
     launch: ['assets/audio/launch.m4a', 'assets/audio/launch.mp3'],
-    volume: 0.8,
-    debug: true            // affiche un message si un son est introuvable ou refusé (mets false une fois tout réglé)
+    debug: false             // true : affiche un message si un son est introuvable ou refusé
   },
-  bootMs: 3600,              // durée de l'écran de chargement (ms)
-  recent: 'ad-mairie',  // projet « récent » par défaut (remplacé automatiquement par le dépôt mis à jour le plus récemment)
+  bootMs: 3000,              // durée de l'écran de démarrage (ms)
+  recent: 'ad-mairie',       // projet « récent » par défaut (remplacé automatiquement par le dépôt mis à jour le plus récemment)
+
   projects: [
     { repo: 'portfolio', name: 'Portfolio', img: 'assets/img/portfolio.png', fit: 'icon', bg: ['#0f3057', '#2a8fd6'],
       live: 'https://ayoubhry.github.io/portfolio/', open: 'live',
@@ -31,12 +44,13 @@ window.SITE = {
     { repo: 'ad-mairie', name: 'AD Mairie', img: 'assets/img/ad-mairie.svg', fit: 'icon', bg: ['#10264f', '#3b6fd8'], state: 'BTS SIO',
       live: 'https://ayoubhry.github.io/ad-mairie/', open: 'live',
       desc: "Système d'information d'une mairie fictive (Condé en Normandie) réalisé en BTS SIO SISR : Active Directory, VLAN, DHCP/DNS, intranet, DMZ web et partages SMB.",
-      tags: ['Windows Server', 'PowerShell', 'Cisco Packet Tracer'] },
+      tags: ['Windows Server', 'PowerShell', 'Cisco Packet Tracer'] }
   ],
-  /* Compétences : une ligne = un bloc. Colle ici celles de ton profil LinkedIn (Profil > Compétences). */
+
+  /* Compétences : une ligne = un bloc. */
   skills: [
     { t: 'Développement web', n: 'Portfolio, Docs et interface de Mcdo Tracker', items: ['HTML 5', 'CSS 3', 'JavaScript', 'GitHub Pages'] },
     { t: 'Python', n: 'Serveur, scraping et carte dans Mcdo Tracker', items: ['Flask', 'Playwright', 'API REST', 'Leaflet'] },
-    { t: 'BTS SIO option SISR', n: "Les 3 blocs de compétences du diplôme", items: ['Support et services informatiques', 'Administration systèmes et réseaux', 'Cybersécurité'] }
+    { t: 'BTS SIO option SISR', n: 'Les 3 blocs de compétences du diplôme', items: ['Support et services informatiques', 'Administration systèmes et réseaux', 'Cybersécurité'] }
   ]
 };

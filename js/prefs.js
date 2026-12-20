@@ -1,29 +1,65 @@
 /* Préférences enregistrées dans le navigateur (localStorage) et appliquées à la page. */
 (() => {
-  const root = document.documentElement;
-  const D = { theme: 'auto', wall: 'plain', accent: 'cyan', clock24: true, sound: true, anim: true, depth: true, intro: true };
+  const root = document.documentElement, S = window.SITE || {};
+  const OPT = {
+    theme: ['auto', 'light', 'dark'],
+    wall: ['aurore', 'reseau', 'dune', 'uni'],
+    accent: ['blue', 'violet', 'pink', 'orange', 'green', 'teal'],
+    shell: ['auto', 'macos', 'windows', 'linux']
+  };
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const D = {
+    theme: 'auto', wall: 'aurore', accent: 'blue', shell: OPT.shell.includes(S.defaultShell) ? S.defaultShell : 'auto',
+    clock24: true, sound: true, anim: !reduce, depth: true, glass: true, intro: true, welcome: true, volume: .8
+  };
+  const KEY = 'hubos.prefs';
   let v = { ...D }; const subs = [];
-  try { Object.assign(v, JSON.parse(localStorage.getItem('prefs') || '{}')); } catch (_) {}
-  const mq = matchMedia('(prefers-color-scheme: dark)');
-  function apply() {
-    root.dataset.theme = v.theme === 'auto' ? (mq.matches ? 'dark' : 'light') : v.theme;
-    root.dataset.accent = v.accent; root.dataset.anim = v.anim ? 'on' : 'off';
-    const fx = document.getElementById('bgfx'); if (fx) fx.className = 'wp-' + v.wall;
-    const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(root).getPropertyValue('--bg').trim();
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY) || '{}');
+    Object.keys(D).forEach(k => {
+      if (!(k in s)) return;
+      if (OPT[k]) { if (OPT[k].includes(s[k])) v[k] = s[k]; } else if (typeof s[k] === typeof D[k]) v[k] = s[k];
+    });
+  } catch (_) {}
+
+  const mqDark = matchMedia('(prefers-color-scheme: dark)');
+  const mqMobile = matchMedia('(max-width: 760px), (max-height: 480px) and (pointer: coarse)');
+  function detectShell() {
+    const ua = navigator.userAgent || '', pf = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+    if (/Mac|iPhone|iPad|iPod/i.test(pf + ua)) return 'macos';
+    if (/Win/i.test(pf + ua)) return 'windows';
+    if (/Linux|X11|CrOS|Android/i.test(pf + ua)) return 'linux';
+    return 'macos';
   }
-  const save = () => { try { localStorage.setItem('prefs', JSON.stringify(v)); } catch (_) {} };
+  const shell = () => v.shell === 'auto' ? detectShell() : v.shell;
+  const dark = () => v.theme === 'auto' ? mqDark.matches : v.theme === 'dark';
+
+  function apply() {
+    root.dataset.theme = dark() ? 'dark' : 'light';
+    root.dataset.accent = v.accent;
+    root.dataset.wall = v.wall;
+    root.dataset.anim = v.anim ? 'on' : 'off';
+    root.dataset.glass = v.glass ? 'on' : 'off';
+    root.dataset.shell = mqMobile.matches ? 'mobile' : shell();
+    root.dataset.mobile = mqMobile.matches ? '1' : '0';
+    const m = document.querySelector('meta[name=theme-color]');
+    if (m) m.content = dark() ? '#0b0e1a' : '#e8eefb';
+  }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (_) {} };
   window.PREFS = {
-    D, get: k => v[k], on: f => subs.push(f),
+    D, OPT, get: k => v[k], on: f => { subs.push(f); return () => { const i = subs.indexOf(f); if (i >= 0) subs.splice(i, 1); }; },
+    shell, dark, detectShell,
+    get mobile() { return mqMobile.matches; },
     set(k, x) { v[k] = x; save(); apply(); subs.forEach(f => f(k)); },
     reset() { v = { ...D }; save(); apply(); subs.forEach(f => f('*')); }
   };
-  mq.addEventListener && mq.addEventListener('change', apply);
+  mqDark.addEventListener && mqDark.addEventListener('change', () => { apply(); subs.forEach(f => f('theme')); });
+  mqMobile.addEventListener && mqMobile.addEventListener('change', () => { apply(); subs.forEach(f => f('mobile')); });
   apply();
-  // filet de sécurité : si js/sfx.js n'est pas chargé, les appels aux sons ne font plus planter le site
-  window.SFX = { has: () => false, play: () => false, stop() {}, duration: () => 0, status: () => 'js/sfx.js non chargé : ajoute-le aux scripts de index.html (voir la ligne js/sfx.js)' };
+
   // effet de profondeur : le fond suit légèrement la souris
-  addEventListener('mousemove', e => {
-    if (!v.depth || !v.anim) return;
+  addEventListener('pointermove', e => {
+    if (!v.depth || !v.anim || e.pointerType === 'touch') return;
     root.style.setProperty('--mx', (e.clientX / innerWidth - .5).toFixed(3));
     root.style.setProperty('--my', (e.clientY / innerHeight - .5).toFixed(3));
   }, { passive: true });
