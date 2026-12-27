@@ -12,7 +12,7 @@
   HUB.appIcon = a => {
     const st = `--a:${a.bg[0]};--b:${a.bg[1]}`;
     const inner = a.img ? `<img src="${a.img}" alt="" draggable="false">` : ico(a.glyph);
-    return `<span class="ai${a.light ? ' light' : ''}${a.img ? ' img' : ''}" style="${st}">${inner}</span>`;
+    return `<span class="ai${a.light ? ' light' : ''}${a.img ? ' img' : ''}${a.p && a.p.fit === 'full' ? ' full' : ''}" style="${st}">${inner}</span>`;
   };
 
   HUB.openUrl = u => { window.open(u, '_blank', 'noopener'); };

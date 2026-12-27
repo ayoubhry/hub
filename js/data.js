@@ -15,7 +15,7 @@ window.SITE = {
   avatar: 'https://avatars.githubusercontent.com/u/189090772',
   email: 'ayoub.houraoui.contact@gmail.com',
   linkedin: 'https://fr.linkedin.com/in/ayoub-houraoui',
-  about: "Cette page réunit mes projets : un portfolio, un dépôt de documentation, un outil qui cartographie les menus des McDonald's de Caen et le projet d'infrastructure d'une mairie réalisé en BTS SIO.",
+  about: "Cette page réunit mes projets : un portfolio, un dépôt de documentation, un outil qui cartographie les menus des McDonald's de Caen, le projet d'infrastructure d'une mairie réalisé en BTS SIO, un logiciel de machines virtuelles et un lecteur de musique.",
 
   defaultShell: 'auto',
 
@@ -27,7 +27,7 @@ window.SITE = {
     debug: false             // true : affiche un message si un son est introuvable ou refusé
   },
   bootMs: 3000,              // durée de l'écran de démarrage (ms)
-  recent: 'ad-mairie',       // projet « récent » par défaut (remplacé automatiquement par le dépôt mis à jour le plus récemment)
+  recent: 'kernos',          // projet « récent » par défaut (remplacé automatiquement par le dépôt mis à jour le plus récemment)
 
   projects: [
     { repo: 'portfolio', name: 'Portfolio', img: 'assets/img/portfolio.png', fit: 'icon', bg: ['#0f3057', '#2a8fd6'],
@@ -44,11 +44,20 @@ window.SITE = {
     { repo: 'ad-mairie', name: 'AD Mairie', img: 'assets/img/ad-mairie.svg', fit: 'icon', bg: ['#10264f', '#3b6fd8'], state: 'BTS SIO',
       live: 'https://ayoubhry.github.io/ad-mairie/', open: 'live',
       desc: "Système d'information d'une mairie fictive (Condé en Normandie) réalisé en BTS SIO SISR : Active Directory, VLAN, DHCP/DNS, intranet, DMZ web et partages SMB.",
-      tags: ['Windows Server', 'PowerShell', 'Cisco Packet Tracer'] }
+      tags: ['Windows Server', 'PowerShell', 'Cisco Packet Tracer'] },
+    { repo: 'kernos', name: 'Kernos', img: 'assets/img/kernos.png', fit: 'icon', bg: ['#05070c', '#12244a'],
+      live: 'https://ayoubhry.github.io/kernos/', open: 'live',
+      desc: "Logiciel de machines virtuelles pour Windows, gratuit, open source et en français : il fait tourner Linux ou Windows dans une fenêtre, avec instantanés, dossiers partagés et labo réseau.",
+      tags: ['Rust', 'Virtualisation', 'Réseau'] },
+    { repo: 'soundstream', name: 'Soundstream', img: 'assets/img/soundstream.png', fit: 'full', bg: ['#1c1236', '#4a2450'],
+      live: 'https://ayoubhry.github.io/soundstream/', open: 'live',
+      desc: "Lecteur de musique de bureau pour Windows, basé sur le projet open source Pear Desktop : sans publicités, paroles synchronisées, import Spotify et mini-lecteur flottant.",
+      tags: ['Electron', 'TypeScript', 'SolidJS'] }
   ],
 
   /* Compétences : une ligne = un bloc. */
   skills: [
+    { t: 'Applications de bureau', n: 'Kernos et Soundstream', items: ['Rust', 'TypeScript', 'Electron', 'SolidJS'] },
     { t: 'Développement web', n: 'Portfolio, Docs et interface de Mcdo Tracker', items: ['HTML 5', 'CSS 3', 'JavaScript', 'GitHub Pages'] },
     { t: 'Python', n: 'Serveur, scraping et carte dans Mcdo Tracker', items: ['Flask', 'Playwright', 'API REST', 'Leaflet'] },
     { t: 'BTS SIO option SISR', n: 'Les 3 blocs de compétences du diplôme', items: ['Support et services informatiques', 'Administration systèmes et réseaux', 'Cybersécurité'] }
